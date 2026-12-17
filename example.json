@@ -1,0 +1,35 @@
+{
+  "before_cells": 2,
+  "after_cells": 2,
+  "reordered": 2,
+  "changes": [
+    {
+      "cell": "id:beta",
+      "before": 2,
+      "after": 1,
+      "old_type": "code",
+      "new_type": "code",
+      "changes": [
+        "order",
+        "edited"
+      ],
+      "source_diff": [
+        "--- before:2\n",
+        "+++ after:1\n",
+        "@@ -1 +1 @@\n",
+        "-y = 0",
+        "+y = 1"
+      ]
+    },
+    {
+      "cell": "id:alpha",
+      "before": 1,
+      "after": 2,
+      "old_type": "code",
+      "new_type": "code",
+      "changes": [
+        "order"
+      ]
+    }
+  ]
+}

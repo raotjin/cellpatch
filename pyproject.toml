@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cellpatch"
+description = "Review notebook source changes and moves, without output or metadata churn."
+version = "0.1.0"
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+cellpatch = "cellpatch:main"
+
+[tool.setuptools]
+py-modules = ["cellpatch"]
